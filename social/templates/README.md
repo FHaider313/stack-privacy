@@ -10,3 +10,6 @@ Branded 1080x1440 Instagram posts, rendered from a small JSON file. No design-to
 
 The script warns if text overflows and checks any QR code actually scans.
 See `examples/` for one spec of each kind.
+
+STACK screenshot posts: add `"screenshot": "stack/screenshots/<file>.png"` (path relative to `social/`) to show a real app screenshot in a phone frame beside the bullets.
+Use `"logo_size"` (e.g. 260) and `"headline_size"` (e.g. 84) to make room when a screenshot is shown.

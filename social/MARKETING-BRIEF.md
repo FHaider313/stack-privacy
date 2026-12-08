@@ -1,0 +1,51 @@
+# Marketing brief for Furqan's automated social posts
+
+Read by the scheduled tasks that fill the Buffer queue. Keep it current; edit here, not in the task prompts.
+
+## Approval model
+Furqan chose **auto-schedule with veto** (Dec 2026): posts are scheduled straight into Buffer at least 2 days ahead, and every run ends by sending him the list (account, date/time, caption first line, image link) so he can delete or change any of them in Buffer. Never use "share now".
+
+## Buffer
+- Organisation: `6b159a82e9985ba1f6387ce8` ("My organization"), timezone Europe/London. Free plan: 3 channels, 10 scheduled posts (treat as the limit per channel; if Buffer refuses for a limit, stop adding to that channel).
+- Channels:
+  - STACK Instagram `@stack_gym_log`: `6b15a9fd5ead0a865d3625fb`
+  - SQE Instagram `@sqe1madesimple`: `6b15a8cf5ead0a865d36121a`
+  - Furqan's personal LinkedIn: `6b15aa345ead0a865d362bed` (conveyancing carousel guides only; handled by the LinkedIn task)
+- Instagram posts: image asset (public URL) + `metadata.instagram = {type: "post", shouldShareToFeed: true}`, `schedulingType: "automatic"`, `mode: "customScheduled"`.
+- LinkedIn guides: `assets: [{document: {url, title, thumbnailUrl}}]`.
+- Slots: STACK at 19:18, SQE at 19:00, LinkedIn at 08:30 (London). One post per channel per day at most; don't double-book a day that already has a post on that channel.
+
+## Image hosting
+Repo `FHaider313/stack-privacy` (GitHub Pages: `https://fhaider313.github.io/stack-privacy/`). Commit as "Furqan Haider" <FHaider313@users.noreply.github.com>, push to `main`, then wait until the URL returns 200 before giving it to Buffer.
+- STACK images: `social/stack/`; screenshots Furqan supplies: `social/stack/screenshots/`
+- SQE images: `social/sqe/`
+- LinkedIn PDFs and covers: `social/linkedin/`
+- Post templates: `social/templates/render.py` (see its README). Brands `stack` and `sqe`. It checks overflow and that QR codes scan; fix any warning before using an image.
+- Logs: `social/post-log.csv` (every Instagram post scheduled) and `social/linkedin/queued-log.csv` (every LinkedIn guide queued).
+
+## STACK (gym app)
+- "STACK: Gym Workout Tracker", Android, Google Play: https://play.google.com/store/apps/details?id=com.furqanhaider.gymapp
+- Price: 7-day free trial, then £2.50 once, for life. No subscription.
+- Features: log sets, reps and weights (kg or lb); PBs and 1, 2 and 3 rep maxes; monthly stats; works with no Wi-Fi; paperless.
+- Slogans: "LOG YOUR LIFTS. OWN YOUR PROGRESS. IT'S YOU AGAINST YOU." and "LIFT IT. LOG IT. TRACK IT. STACK!" Use the original blue deadlifter logo (`social/brand/stack-logo.png`), dark slate + blue `#0092CA`.
+- Post mix: (1) screenshot posts: one real app screenshot from `social/stack/screenshots/` shown in a phone-shaped frame on the STACK template, headline about that feature; (2) motivational posts: short punchy lifting line (consistency, progressive overload, "beat last week"), ending with the app; (3) occasional "how to" (e.g. how to use your 1RM). Never invent reviews, user numbers, ratings or results. If no screenshots exist yet, make motivational and feature posts only.
+- Captions: 60–120 words, hook first line, 1 clear CTA ("Try it free for 7 days — link in bio / search STACK: Gym Workout Tracker"), 6–9 hashtags (#gym #workouttracker #gymapp #progressiveoverload #strengthtraining #gymmotivation #ukgym ...).
+
+## SQE1 notes
+- Sold as "Furqan Haider – Tools to Confidence" on Payhip: store https://payhip.com/FHLawNotes; **free samples first**: https://payhip.com/b/40No2 (the QR on posts and the @sqe1madesimple bio link point here).
+- Products (checked 8 Dec 2026): six modules £29 each, each with a question bank in the SRA single-best-answer style (Business Law and Practice; Dispute Resolution; Public Law and Legal Services; Property Practice and Land Law; Wills, Trusts and Accounts; Criminal Law and Practice); FLK1 Toolkit £69; FLK2 Toolkit £69; Complete Toolkit £89 launch price (was £119), covers everything incl. timed mock papers. Re-check the store page before quoting a price.
+- The notes are Furqan's own notes. Source PDFs on his PC: `C:\Users\FHaid\Documents\FHLawNotes-Payhip-PDFs\SQE1-<Module>-Full-Module.pdf` (and `-Question-Bank.pdf`). Never post whole pages or long extracts: 3 short learning points per post, in your own words, faithful to the notes.
+- Weekly module post: rotate through the six modules in the order above (see `social/post-log.csv` for the last one), "3 things to know about <topic>" on the `sqe` template's `points` block, then the QR to free samples.
+- Other SQE posts: exam-technique tips, "what's inside" product posts, value posts (below), question-of-the-week (one SBA-style question from the question bank, answer in the caption).
+- **Every SQE caption ends with:** "SQE is a trade mark of the SRA, used under licence. Not affiliated with or endorsed by the SRA or Kaplan." Never use "SQE" in a way that implies official status. LAWSOC15 and the affiliate link are for law societies only: never in public posts. Don't promote Stuvia.
+- Hashtags: #SQE #SQE1 #FLK1 #FLK2 #lawstudent #UKlaw #futuresolicitor #lawrevision #studygram (+ module tag).
+
+### Value and comparison posts (UK advertising rules apply)
+Furqan wants posts showing his notes are good value and help people learn with confidence. CAP Code rules 3.33–3.40 apply to any comparison:
+- Compare like with like, or make the difference explicit: his notes are revision notes, not a taught course. Allowed framing: "Taught SQE1 prep courses are listed from thousands of pounds (e.g. BPP SQE1 self-study from £4,200, bpp.com). My complete SQE1 notes set is £89. It's not a course: it's revision notes and mocks you can use on their own or alongside one."
+- Every price you quote must be current, checked on the provider's own site in that run, and the source named in the caption.
+- No "better than <named provider>", no pass-rate or "guaranteed pass" claims, nothing that knocks a competitor. Say what's distinctive instead: plain English, one person's consistent notes across all six modules, SBA-style question banks, timed mocks, free samples to try first, low price.
+- Exam facts (fees, dates) only from sqe.sra.org.uk, checked in that run.
+
+## Tone
+Confident, friendly, short sentences, no hype words ("revolutionary", "ultimate"). UK spelling.

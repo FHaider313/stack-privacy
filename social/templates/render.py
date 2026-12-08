@@ -39,9 +39,19 @@ def stack_html(s):
     if s.get("qr"):
         qr = f'<div class="qr"><img src="{data_uri(qr_png(s["qr"]["url"]))}"><span>{e(s["qr"].get("caption",""))}</span></div>'
     cta = s.get("cta", {})
+    shot = ""
+    if s.get("screenshot"):
+        p = pathlib.Path(s["screenshot"])
+        if not p.is_absolute():
+            p = (HERE.parent / s["screenshot"]).resolve()
+        mime = "image/jpeg" if p.suffix.lower() in (".jpg", ".jpeg") else "image/png"
+        uri = f"data:{mime};base64," + base64.b64encode(p.read_bytes()).decode()
+        shot = f'<div class="phone"><img src="{uri}"></div>'
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 *{{box-sizing:border-box;margin:0;padding:0}}
 body{{width:{W}px;height:{H}px;overflow:hidden;font-family:'DM Sans','Poppins',sans-serif;background:#1C1F26;color:#fff}}
+.phone{{flex:none;width:{s.get('phone_width',330)}px;border-radius:44px;border:12px solid #0B0D11;background:#0B0D11;box-shadow:0 0 0 3px #0092CA,0 30px 70px rgba(0,0,0,.55);overflow:hidden}}
+.phone img{{display:block;width:100%;border-radius:32px}}
 .post{{position:relative;width:{W}px;height:{H}px;overflow:hidden;
   background:radial-gradient(ellipse at 50% 22%,#2E313A 0,#2E313A 22%,#1A1D24 70%,#121419 100%)}}
 .grid{{position:absolute;inset:0;background-image:linear-gradient(rgba(0,146,202,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(0,146,202,.07) 1px,transparent 1px);background-size:54px 54px}}
@@ -66,7 +76,7 @@ li:last-child{{border-bottom:none}}
 </style></head><body><div class="post"><div class="grid"></div><div class="frame"></div><div class="bar"></div>
 <div class="wrap"><div class="logo"></div><h1>{head}</h1>
 {f'<div class="acc">{e(s["accent"])}</div>' if s.get("accent") else ''}
-<div class="mid">{f'<ul>{bullets}</ul>' if bullets else ''}{qr}</div></div>
+<div class="mid">{shot}{f'<ul>{bullets}</ul>' if bullets else ''}{qr}</div></div>
 {f'<div class="cta">{e(cta.get("left",""))} <b>{e(cta.get("highlight",""))}</b></div>' if cta else ''}
 </div></body></html>"""
 

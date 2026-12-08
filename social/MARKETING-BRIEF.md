@@ -37,7 +37,7 @@ Repo `FHaider313/stack-privacy` (GitHub Pages: `https://fhaider313.github.io/sta
 - The notes are Furqan's own notes. Source PDFs on his PC: `C:\Users\FHaid\Documents\FHLawNotes-Payhip-PDFs\SQE1-<Module>-Full-Module.pdf` (and `-Question-Bank.pdf`). Never post whole pages or long extracts: 3 short learning points per post, in your own words, faithful to the notes.
 - Weekly module post: rotate through the six modules in the order above (see `social/post-log.csv` for the last one), "3 things to know about <topic>" on the `sqe` template's `points` block, then the QR to free samples.
 - Other SQE posts: exam-technique tips, "what's inside" product posts, value posts (below), question-of-the-week (one SBA-style question from the question bank, answer in the caption).
-- **Every SQE caption ends with:** "SQE is a trade mark of the SRA, used under licence. Not affiliated with or endorsed by the SRA or Kaplan." Never use "SQE" in a way that implies official status. LAWSOC15 and the affiliate link are for law societies only: never in public posts. Don't promote Stuvia.
+- **Every SQE caption ends with:** "SQE is a trade mark of the SRA, used under licence. Not affiliated with or endorsed by the SRA or Kaplan." Never use "SQE" in a way that implies official status. The law-society discount code and the affiliate link are for law societies only: never in public posts. Don't promote Stuvia.
 - Hashtags: #SQE #SQE1 #FLK1 #FLK2 #lawstudent #UKlaw #futuresolicitor #lawrevision #studygram (+ module tag).
 
 ### Value and comparison posts (UK advertising rules apply)

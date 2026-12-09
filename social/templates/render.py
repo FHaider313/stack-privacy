@@ -105,6 +105,11 @@ def sqe_html(s):
         pts = "".join(f'<div class="pt"><div class="num n{(i%3)+1}">{i+1}</div><div><b>{e(p["title"])}</b>{f"<p>{e(p.get("text",""))}</p>" if p.get("text") else ""}</div></div>'
                       for i, p in enumerate(s["points"]))
         body = f'<div class="card covered"><div class="title">{e(s.get("block_title",""))}</div><div class="pts">{pts}</div></div>'
+    elif block == "question":
+        q = s["question"]
+        opts = "".join(f'<div class="opt"><div class="num n{(i%3)+1}">{"ABCDE"[i]}</div><span>{e(o)}</span></div>' for i, o in enumerate(q["options"]))
+        body = (f'<div class="card covered"><div class="title">{e(s.get("block_title","Question of the week"))}</div>'
+                f'<p class="scen">{e(q["scenario"])}</p><p class="ask">{e(q["ask"])}</p><div class="opts">{opts}</div></div>')
     ticks = "".join(f'<div class="b"><div class="tick t{(i%3)+1}">✓</div>{e(t)}</div>' for i, t in enumerate(s.get("ticks", [])))
     qr = s.get("qr")
     row = ""
@@ -145,6 +150,8 @@ h1 .hl{{color:#3A86FF}}
 .pts{{display:flex;flex-direction:column;gap:22px;padding:8px 10px}}
 .pt{{display:flex;gap:22px;align-items:flex-start}}.pt b{{display:block;font-family:'Poppins';font-weight:800;font-size:30px;line-height:1.15}}.pt p{{font-size:23px;font-weight:500;margin-top:4px;line-height:1.3;opacity:.85}}
 .num{{flex:none;width:58px;height:58px;border-radius:18px;color:#fff;font-family:'Anton';font-size:34px;display:flex;align-items:center;justify-content:center}}
+.scen{{font-size:25px;font-weight:500;line-height:1.35;padding:0 14px}}.ask{{font-family:'Poppins';font-weight:800;font-size:28px;line-height:1.2;margin:16px 14px 14px}}
+.opts{{display:flex;flex-direction:column;gap:12px;padding:0 10px 10px}}.opt{{display:flex;gap:18px;align-items:center;font-size:23px;font-weight:600;line-height:1.25}}.opt .num{{width:48px;height:48px;font-size:28px;border-radius:14px}}
 .n1{{background:#3A86FF}}.n2{{background:#FF5D8F}}.n3{{background:#FFBE0B}}
 .row{{margin-top:20px;display:grid;grid-template-columns:1.25fr 1fr;gap:22px;width:100%}}.row.solo{{grid-template-columns:1fr}}
 .benefits{{padding:22px 26px;display:flex;flex-direction:column;justify-content:center;gap:18px}}

@@ -46,6 +46,8 @@ Furqan wants posts showing his notes are good value and help people learn with c
 - Every price you quote must be current, checked on the provider's own site in that run, and the source named in the caption.
 - No "better than <named provider>", no pass-rate or "guaranteed pass" claims, nothing that knocks a competitor. Say what's distinctive instead: plain English, one person's consistent notes across all six modules, SBA-style question banks, timed mocks, free samples to try first, low price.
 - Exam facts (fees, dates) only from sqe.sra.org.uk, checked in that run.
+- Never say or imply the notes contain, use, are based on, or combine material from any other provider (Datalaw, Devil's Advocate, College of Legal Practice, ULaw, BPP, BARBRI, QLTS, Kaplan or anyone else). Never use another provider's name or logo as a selling point. The only provider names allowed are in a price comparison as above.
+- Author credentials you may use: "written by an LLB and LLM legal professional". The notes are described as his own notes, written in his own words.
 
 ## Tone
 Confident, friendly, short sentences, no hype words ("revolutionary", "ultimate"). UK spelling.

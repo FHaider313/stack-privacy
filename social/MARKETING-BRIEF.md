@@ -56,3 +56,9 @@ Confident, friendly, short sentences, no hype words ("revolutionary", "ultimate"
 Real app screenshots are in `social/stack/screenshots/` (status bar cropped; `crops/` holds tighter versions for posts).
 Ready-made posts are in `social/stack/screenshot-queue.json` (image, Buffer asset id, alt text, caption, status).
 Each STACK top-up: schedule queued items FIRST, oldest first, at the next free 19:18 slots (Buffer allows 10 scheduled posts per channel), then mark them "scheduled" with the date and post id. After the queue is used up, keep roughly 1 in 3 STACK posts as a screenshot post, made with render.py using a file from `screenshots/` and only describing features visible in it.
+
+## Buffer features to use (Dec 2026)
+- Instagram carousels of up to 20 items. Use them: carousels usually get more saves and reach than single images. Every slide must have the same size (1080x1440). Queue items with "type": "carousel" list their slides in "images"; upload each with upload_asset and attach all in order.
+- SQE: once a week, turn that week's module points into a 5-7 slide carousel (cover, 3-5 point slides, free-samples slide with the QR). Points must be short and in your own words; never copy pages from the notes.
+- STACK: about once a fortnight, a carousel (app tour, a how-to in steps, or several PB/feature screens).
+- Direct file uploads from the workspace (upload_asset with "file") need uploads.buffer.com allowed in Claude's network settings. Until that's allowed, keep uploading by public URL from GitHub Pages.

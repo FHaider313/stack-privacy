@@ -1,5 +1,22 @@
 [
  {
+  "type": "carousel",
+  "images": [
+   "stack/carousel-app-tour/01.png",
+   "stack/carousel-app-tour/02.png",
+   "stack/carousel-app-tour/03.png",
+   "stack/carousel-app-tour/04.png",
+   "stack/carousel-app-tour/05.png",
+   "stack/carousel-app-tour/06.png",
+   "stack/carousel-app-tour/07.png",
+   "stack/carousel-app-tour/08.png"
+  ],
+  "buffer_asset_ids": [],
+  "alt": "STACK app tour carousel: pick your day, choose a lift, log the set with PBs flagged, look back at every session, see the month at a glance, track body weight, then a QR code to get STACK on Google Play.",
+  "caption": "Inside STACK: the 60-second tour 👉 Swipe through.\n\n1️⃣ Pick your day: last week's session is ready to repeat\n2️⃣ Choose a lift from 100+ exercises\n3️⃣ Log the set: new PBs are flagged instantly\n4️⃣ Look back at every set and session\n5️⃣ See your month at a glance\n6️⃣ Track your body weight beside your lifts\n\nAll stored on your phone, with no Wi-Fi needed.\n\nTry it free for 7 days, then it's £2.50 once, for life. No subscription. Link in bio, or search \"STACK: Gym Workout Tracker\" on Google Play.\n\n#gym #gymapp #workouttracker #gymlog #strengthtraining #progressiveoverload #ukgym",
+  "status": "queued"
+ },
+ {
   "image": "stack/2026-12-20-app-new-pb.png",
   "buffer_asset_id": "6b1aaf35acc3468261bfca61",
   "alt": "STACK app screenshot: logging barbell bench press, sets flagged as a new 2 rep max and 1 rep max. Text: New PB? STACK spots it.",

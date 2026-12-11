@@ -21,3 +21,4 @@ date_scheduled,channel,scheduled_for,type,topic_or_module,image_path,buffer_post
 2026-12-09,sqe,2026-12-19T19:00,inside,What's inside: Dispute Resolution,sqe/2026-12-19-inside-dr.png,6b19c5f8b612582ec32334e3
 2026-12-09,stack,2026-12-19T19:18,motivational,Start before January,stack/2026-12-19-dont-wait-for-january.png,6b19c5f8a7edc30928c629e2
 2026-12-09,sqe,2026-12-20T19:00,tip,Exam technique: session groups from Jan 2027,sqe/2026-12-20-tip-sessions-2027.png,6b19c5f90fc1e806a47b2d3f
+2026-12-11,stack,2026-12-20T19:18,carousel,STACK app tour (8 slides),stack/carousel-app-tour/,6b1b9ab0d26164b7b9eeeed1

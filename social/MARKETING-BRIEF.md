@@ -62,3 +62,9 @@ Each STACK top-up: schedule queued items FIRST, oldest first, at the next free 1
 - SQE: once a week, turn that week's module points into a 5-7 slide carousel (cover, 3-5 point slides, free-samples slide with the QR). Points must be short and in your own words; never copy pages from the notes.
 - STACK: about once a fortnight, a carousel (app tour, a how-to in steps, or several PB/feature screens).
 - Direct file uploads from the workspace (upload_asset with "file") need uploads.buffer.com allowed in Claude's network settings. Until that's allowed, keep uploading by public URL from GitHub Pages.
+
+## Lessons from Instagram insights (12 Nov - 11 Dec 2026)
+- Lead with a concrete moment or one useful rule, not the slogan. Don't open two posts in a row with the same line. "Log your lifts. Own your progress" and the price go at the END, as a sign-off.
+- Every post gives a reason to SAVE (one usable rule, method or checklist) or to REPLY: end STACK posts with a real training question ("Which lift are you trying to beat this week?") and SQE posts with a question or "comment your answer".
+- Show the product: aim each week for 1 carousel and, once screen recordings exist in social/stack/recordings/ or social/sqe/recordings/, 1 Reel per account. Judge after 7 days on Views, Saves, Profile visits and Bio link taps, not Likes.
+- Never claim Furqan "has sat the exams" unless the brief says so. Use "written by an LLB and LLM legal professional".

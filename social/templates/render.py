@@ -70,13 +70,17 @@ li:last-child{{border-bottom:none}}
 .qr{{display:flex;flex-direction:column;align-items:center;gap:12px}}
 .qr img{{width:230px;height:230px;border-radius:16px;background:#fff;padding:10px;border:3px solid #0092CA}}
 .qr span{{font-weight:700;font-size:24px;color:#fff}}
+.side{{display:flex;flex-direction:column;align-items:stretch;gap:26px}}
+.side .qr{{flex-direction:row;gap:22px;border:2px solid rgba(0,146,202,.5);border-radius:22px;padding:18px 24px;background:rgba(12,14,18,.55)}}
+.side .qr img{{width:190px;height:190px}}
+.side .qr span{{font-size:32px;line-height:1.2;max-width:290px}}
 .cta{{position:absolute;left:44px;right:44px;bottom:44px;border:2px solid rgba(0,146,202,.7);border-radius:22px;padding:26px 30px;text-align:center;
   font-family:'Anton';font-size:{s.get('cta_size',44)}px;background:rgba(12,14,18,.7)}}
 .cta b{{color:#0092CA;font-weight:400}}
 </style></head><body><div class="post"><div class="grid"></div><div class="frame"></div><div class="bar"></div>
 <div class="wrap"><div class="logo"></div><h1>{head}</h1>
 {f'<div class="acc">{e(s["accent"])}</div>' if s.get("accent") else ''}
-<div class="mid">{shot}{f'<ul>{bullets}</ul>' if bullets else ''}{qr}</div></div>
+<div class="mid">{shot}{(f'<div class="side">' + (f'<ul>{bullets}</ul>' if bullets else '') + qr + '</div>') if (shot and qr) else ((f'<ul>{bullets}</ul>' if bullets else '') + qr)}</div></div>
 {f'<div class="cta">{e(cta.get("left",""))} <b>{e(cta.get("highlight",""))}</b></div>' if cta else ''}
 </div></body></html>"""
 

@@ -1,0 +1,108 @@
+{
+ "brand": "sqe",
+ "name": "2026-12-sqe-jr-deadlines",
+ "slides": [
+  {
+   "headline": [
+    "Judicial review",
+    "deadlines"
+   ],
+   "headline_size": 130,
+   "tagline": "3 rules for SQE1",
+   "block": "points",
+   "block_title": "Swipe for all three",
+   "points": [
+    {
+     "title": "Three months is a longstop"
+    },
+    {
+     "title": "Letters don't stop the clock"
+    },
+    {
+     "title": "Remedies are discretionary"
+    }
+   ],
+   "ticks": [
+    "Public Law & Legal Services",
+    "Save this for revision"
+   ]
+  },
+  {
+   "headline": [
+    "Three months",
+    "is a longstop"
+   ],
+   "headline_size": 120,
+   "tagline": "Rule 1 of 3",
+   "block": "points",
+   "block_title": "The rule",
+   "start": 1,
+   "points": [
+    {
+     "title": "File promptly, and within 3 months",
+     "text": "Time runs from when the grounds arose, usually the date of the decision. Planning decisions: 6 weeks."
+    }
+   ],
+   "ticks": [
+    "Exam trap: a claim inside 3 months can still fail for delay"
+   ]
+  },
+  {
+   "headline": [
+    "Letters don't",
+    "stop the clock"
+   ],
+   "headline_size": 120,
+   "tagline": "Rule 2 of 3",
+   "block": "points",
+   "block_title": "The rule",
+   "start": 2,
+   "points": [
+    {
+     "title": "The protocol doesn't extend time",
+     "text": "The letter before claim and the reply all happen inside the same 3 months."
+    }
+   ],
+   "ticks": [
+    "Exam trap: count from the decision, not the reply"
+   ]
+  },
+  {
+   "headline": [
+    "Remedies are",
+    "discretionary"
+   ],
+   "headline_size": 120,
+   "tagline": "Rule 3 of 3",
+   "block": "points",
+   "block_title": "The rule",
+   "start": 3,
+   "points": [
+    {
+     "title": "Winning isn't a guarantee",
+     "text": "The court can win you the argument and still refuse a remedy, for example because of delay."
+    }
+   ],
+   "ticks": [
+    "No damages for unlawfulness alone"
+   ]
+  },
+  {
+   "headline": [
+    "Want the",
+    "full notes?"
+   ],
+   "headline_size": 96,
+   "tagline": "SQE1 Made Simple",
+   "block": "subjects",
+   "qr": {
+    "url": "https://payhip.com/b/40No2",
+    "caption": "Free sample notes"
+   },
+   "ticks": [
+    "Plain English, no padding",
+    "A practice question in every unit"
+   ]
+  }
+ ]
+}

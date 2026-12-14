@@ -1,0 +1,9 @@
+{"brand":"stack","name":"2026-12-stack-beat-last-week","video":{"seconds":[2.5,3,3,3,4],"fade":0.3},"slides":[
+ {"headline":["Beat last week.","Every week."],"headline_size":130,"logo_size":420,"accent":"3 taps with STACK"},
+ {"headline":["1. Repeat","last week"],"headline_size":110,"logo_size":200,"accent":"Your last session, one tap away","screenshot":"stack/screenshots/crops/01-lift-home-repeat-workout.png","phone_width":600},
+ {"headline":["2. Log the set"],"headline_size":110,"logo_size":200,"accent":"New PBs flagged live","screenshot":"stack/screenshots/crops/10-log-set-new-1rm.png","phone_width":600},
+ {"headline":["3. See your month"],"headline_size":110,"logo_size":200,"accent":"Works with no Wi-Fi","screenshot":"stack/screenshots/crops/04-hub-offline-calendar.png","phone_width":600},
+ {"headline":["Lift it. Log it.","Track it."],"headline_size":120,"logo_size":320,"accent":"7 days free. Then £2.50 once, for life.","accent_size":50,
+  "bullets":["No subscription","kg or lb","No Wi-Fi needed"],
+  "qr":{"url":"https://play.google.com/store/apps/details?id=com.furqanhaider.gymapp","caption":"Get STACK on Google Play"}}
+]}

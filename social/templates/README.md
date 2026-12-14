@@ -13,3 +13,6 @@ See `examples/` for one spec of each kind.
 
 STACK screenshot posts: add `"screenshot": "stack/screenshots/<file>.png"` (path relative to `social/`) to show a real app screenshot in a phone frame beside the bullets.
 Use `"logo_size"` (e.g. 260) and `"headline_size"` (e.g. 84) to make room when a screenshot is shown.
+
+TikTok (1080x1920): `tiktok.py` reuses these templates for TikTok slides and short videos. See `../tiktok/README.md`.
+SQE `points` block: `"start": 2` numbers the first point 2, for one-point carousel slides.

@@ -106,7 +106,8 @@ def sqe_html(s):
             cols += f'<div class="col c{i}"><h3>{k}</h3>{pills}</div>'
         body = f'<div class="card covered"><div class="title">{e(s.get("block_title","WHAT\'S COVERED"))}</div><div class="cols">{cols}</div></div>'
     elif block == "points":
-        pts = "".join(f'<div class="pt"><div class="num n{(i%3)+1}">{i+1}</div><div><b>{e(p["title"])}</b>{f"<p>{e(p.get("text",""))}</p>" if p.get("text") else ""}</div></div>'
+        st = s.get("start", 1) - 1  # number of the first point, for one-point carousel slides
+        pts = "".join(f'<div class="pt"><div class="num n{((st+i)%3)+1}">{st+i+1}</div><div><b>{e(p["title"])}</b>{f"<p>{e(p.get("text",""))}</p>" if p.get("text") else ""}</div></div>'
                       for i, p in enumerate(s["points"]))
         body = f'<div class="card covered"><div class="title">{e(s.get("block_title",""))}</div><div class="pts">{pts}</div></div>'
     elif block == "question":

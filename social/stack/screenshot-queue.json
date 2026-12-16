@@ -50,14 +50,18 @@
   "buffer_asset_id": "6b1aaf37c6674e07a2c84d9f",
   "alt": "STACK app screenshot: the Hub showing Local DB Active, days lifted, PBs, cardio calories and a workout calendar. Text: Your data stays on your phone.",
   "caption": "Your data stays on your phone. 🔒\n\nEverything you log in STACK is stored on your device, so the app works fully offline. Basement gym, no signal, flight mode: it doesn't matter.\n\nYour Hub shows days lifted, PBs and cardio totals, with a calendar of every session you've logged.\n\nTry it free for 7 days, then it's £2.50 once, for life. No subscription. Link in bio, or search \"STACK: Gym Workout Tracker\" on Google Play.\n\n#gym #gymapp #workouttracker #privacy #offline #strengthtraining #ukgym",
-  "status": "queued"
+  "status": "scheduled",
+  "scheduled_for": "2026-12-24T19:18",
+  "buffer_post_id": "6b2300e2d3b1d000f9e3d4c8"
  },
  {
   "image": "stack/2026-12-24-app-session-history.png",
   "buffer_asset_id": "6b1aaf38acc3468261bfca65",
   "alt": "STACK app screenshot: a logged session with every set's weight and reps. Text: Every set. Every session.",
   "caption": "Every set. Every session. 📖\n\nTap any day in your calendar and STACK shows the full session: every exercise, every set, every weight and rep, plus your cardio time and calories.\n\nCheck it before you lift, and you'll always know what to beat.\n\nTry it free for 7 days, then it's £2.50 once, for life. No subscription. Link in bio, or search \"STACK: Gym Workout Tracker\" on Google Play.\n\n#gym #gymapp #workouttracker #gymlog #progressiveoverload #strengthtraining #ukgym",
-  "status": "queued"
+  "status": "scheduled",
+  "scheduled_for": "2026-12-26T19:18",
+  "buffer_post_id": "6b2300e3702ba5b8c187eaea"
  },
  {
   "image": "stack/2026-12-26-app-body-weight.png",

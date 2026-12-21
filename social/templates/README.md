@@ -12,6 +12,7 @@ The script warns if text overflows and checks any QR code actually scans.
 See `examples/` for one spec of each kind.
 
 STACK screenshot posts: add `"screenshot": "stack/screenshots/<file>.png"` (path relative to `social/`) to show a real app screenshot in a phone frame beside the bullets.
+Clean solid-colour comparison posts: `clean.py` (see its docstring and `../stack/specs-clean/`).
 Use `"logo_size"` (e.g. 260) and `"headline_size"` (e.g. 84) to make room when a screenshot is shown.
 
 TikTok (1080x1920): `tiktok.py` reuses these templates for TikTok slides and short videos. See `../tiktok/README.md`.

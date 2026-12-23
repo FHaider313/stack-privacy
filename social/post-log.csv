@@ -44,3 +44,9 @@ date_scheduled,channel,scheduled_for,type,topic_or_module,image_path,buffer_post
 2026-12-20,stack,2026-12-30T19:18,motivational,Know your starting numbers before 2027 (QR; no price),stack/2026-12-30-starting-numbers-ny.png,6b2845ed0a2e7b2b4299b245
 2026-12-21,stack,2026-12-21..26,edit,Removed £2.50 from STACK posts 21-26 Dec; urgent New Year CTA; images now *-ny.png,stack/2026-12-2[1-6]-*-ny.png,(existing posts edited)
 2026-12-21,stack,2026-12-22..30,edit,Restyled STACK posts 22-30 Dec as clean solid-colour comparison posts (clean.py),stack/2026-12-2[2-9]-clean-*.png + 2026-12-30-clean-*.png,(existing posts edited)
+2026-12-23,sqe,2026-12-31T19:00,tip,New year July plan: 27 weeks to FLK1,sqe/2026-12-31-tip-july-plan.png,6b2c3b943503cc1080caec98
+2026-12-23,stack,2026-12-31T19:18,motivational,Resolutions fade; logs don't (QR; no price),stack/2026-12-31-clean-resolutions-fade.png,6b2c3b95f4651c6202b63946
+2026-12-23,sqe,2027-01-01T19:00,tip,Write down your why: 3 resolutions that stick,sqe/2027-01-01-tip-write-your-why.png,6b2c3b9519ced2050a715748
+2026-12-23,stack,2027-01-01T19:18,screenshot,Day 1 of 2027: Hub month view (05-hub-day-summary; QR; no price),stack/2027-01-01-clean-day-one-hub.png,6b2c3b9519ced2050a71574a
+2026-12-23,sqe,2027-01-02T19:00,inside,What's inside: Wills Trusts and Accounts,sqe/2027-01-02-inside-wta.png,6b2c3b96f4651c6202b63948
+2026-12-23,stack,2027-01-02T19:18,how-to,Find your starting weights: 2 reps in reserve (QR; no price),stack/2027-01-02-clean-starting-weights.png,6b2c3b963bd26f9f13fc5bf5

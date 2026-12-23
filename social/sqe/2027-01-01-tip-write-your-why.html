@@ -1,0 +1,47 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1440px;overflow:hidden;font-family:'DM Sans','Poppins',sans-serif}
+.post{position:relative;width:1080px;height:1440px;overflow:hidden;background:linear-gradient(170deg,#FFF6E5 0%,#FFE3EC 55%,#E3F1FF 100%);color:#14213D}
+.glow{position:absolute;border-radius:50%;filter:blur(90px);opacity:.45}
+.g1{width:520px;height:520px;background:#FFBE0B;top:-140px;left:-160px}.g2{width:560px;height:560px;background:#3A86FF;top:380px;right:-220px}.g3{width:520px;height:420px;background:#FF5D8F;bottom:-180px;left:120px}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(20,33,61,.14) 1.6px,transparent 1.6px);background-size:28px 28px;opacity:.5;-webkit-mask-image:linear-gradient(180deg,#000 0,transparent 45%)}
+.wrap{position:relative;padding:30px 60px 52px;display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%}
+.logo{flex:none;width:184px;height:184px;border-radius:50%;background:#12294A;border:7px solid #F2B707;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 18px 50px rgba(0,0,0,.28),0 0 0 10px rgba(58,134,255,.18)}
+.logo b{font-family:'Inter';font-weight:900;font-size:58px;color:#fff;letter-spacing:-2px;line-height:1}
+.logo i{font-style:normal;font-family:'Inter';font-weight:800;font-size:17px;color:#F2B707;margin-top:6px}
+h1{font-family:'Anton';font-weight:400;font-size:104px;line-height:.95;text-align:center;margin-top:22px;text-transform:uppercase;letter-spacing:1px}
+h1 .hl{color:#3A86FF}
+.tag{margin-top:12px;font-family:'Poppins';font-weight:700;font-size:34px;letter-spacing:7px;color:#FF3D7F;text-transform:uppercase;display:flex;align-items:center;gap:20px;text-align:center}
+.tag:before,.tag:after{content:"";flex:none;width:60px;height:4px;border-radius:4px;background:#FF3D7F}
+.card{width:100%;background:#fff;border-radius:34px;box-shadow:0 20px 50px rgba(20,33,61,.14)}
+.covered{margin-top:34px;padding:46px 30px 20px;position:relative}
+.covered .title{position:absolute;top:-24px;left:50%;transform:translateX(-50%);background:#14213D;color:#fff;font-family:'Poppins';font-weight:800;font-size:24px;letter-spacing:3px;padding:10px 30px;border-radius:40px;white-space:nowrap;text-transform:uppercase}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px}.col{text-align:center}
+.col h3{font-family:'Poppins';font-weight:800;font-size:26px;display:inline-block;padding:4px 22px;border-radius:30px;margin-bottom:10px;color:#fff}
+.c1 h3{background:#3A86FF}.c2 h3{background:#FF5D8F}
+.pill{display:block;font-weight:600;font-size:18.5px;padding:6px 10px;border-radius:12px;margin-bottom:7px;line-height:1.25}
+.c1 .pill{background:#EAF2FF;border-left:6px solid #3A86FF}.c2 .pill{background:#FFEAF1;border-left:6px solid #FF5D8F}
+.pts{display:flex;flex-direction:column;gap:22px;padding:8px 10px}
+.pt{display:flex;gap:22px;align-items:flex-start}.pt b{display:block;font-family:'Poppins';font-weight:800;font-size:30px;line-height:1.15}.pt p{font-size:23px;font-weight:500;margin-top:4px;line-height:1.3;opacity:.85}
+.num{flex:none;width:58px;height:58px;border-radius:18px;color:#fff;font-family:'Anton';font-size:34px;display:flex;align-items:center;justify-content:center}
+.scen{font-size:25px;font-weight:500;line-height:1.35;padding:0 14px}.ask{font-family:'Poppins';font-weight:800;font-size:28px;line-height:1.2;margin:16px 14px 14px}
+.opts{display:flex;flex-direction:column;gap:12px;padding:0 10px 10px}.opt{display:flex;gap:18px;align-items:center;font-size:23px;font-weight:600;line-height:1.25}.opt .num{width:48px;height:48px;font-size:28px;border-radius:14px}
+.n1{background:#3A86FF}.n2{background:#FF5D8F}.n3{background:#FFBE0B}
+.row{margin-top:20px;display:grid;grid-template-columns:1.25fr 1fr;gap:22px;width:100%}.row.solo{grid-template-columns:1fr}
+.benefits{padding:22px 26px;display:flex;flex-direction:column;justify-content:center;gap:18px}
+.b{display:flex;align-items:center;gap:18px;font-weight:700;font-size:23px;line-height:1.2}
+.tick{flex:none;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:26px;font-weight:900}
+.t1{background:#3A86FF}.t2{background:#FF5D8F}.t3{background:#FFBE0B}
+.qr{padding:16px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.qr img{width:184px;height:184px;border-radius:14px;background:#fff;padding:8px}
+.qr span{margin-top:12px;font-family:'Poppins';font-weight:800;font-size:22px;background:#E3F1FF;padding:6px 18px;border-radius:30px;text-align:center}
+.cta{margin-top:20px;width:100%;background:#14213D;border-radius:30px;padding:8px 30px;display:flex;align-items:center;justify-content:center;gap:22px;color:#fff;box-shadow:0 14px 34px rgba(0,0,0,.22);min-height:100px}
+.cta .lp{font-family:'Poppins';font-weight:800;font-size:28px;text-transform:uppercase;letter-spacing:1px}
+.cta .price{font-family:'Anton';font-size:84px;line-height:1;color:#FFBE0B}
+.cta .rest{font-family:'Poppins';font-weight:700;font-size:28px;line-height:1.15}
+.cta s{font-family:'Poppins';font-weight:700;font-size:28px;opacity:.7;text-decoration-thickness:3px}
+.foot{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-size:16px;font-weight:600}
+</style></head><body><div class="post"><div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div><div class="dots"></div>
+<div class="wrap"><div class="logo"><b>SQE1</b><i>MADE SIMPLE</i></div>
+<h1>Write down<br><span class="hl">your why.</span></h1><div class="tag">New year, SQE1 goal</div>
+<div class="card covered"><div class="title">3 resolutions that stick</div><div class="pts"><div class="pt"><div class="num n1">1</div><div><b>Picture admission day</b><p>The family in the room. The first time someone calls you solicitor. Put it above your desk.</p></div></div><div class="pt"><div class="num n2">2</div><div><b>Small and daily</b><p>25 minutes on a weekday beats one panicked Sunday.</p></div></div><div class="pt"><div class="num n3">3</div><div><b>Test, don&#x27;t just reread</b><p>A few single best answer questions every session. Log every miss.</p></div></div></div></div><div class="row"><div class="card benefits"><div class="b"><div class="tick t1">✓</div>Plain English revision notes</div><div class="b"><div class="tick t2">✓</div>Try free samples first</div></div><div class="card qr"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAUQAAAFEAQAAAAB3kXprAAACIElEQVR4Xu1bUZLDIAiFnfzrDXr/Y/UG8QTsAGpMO7P7/owJb/rRRmcCPEEEy0IYyg82j4hiJoLZVircQcU+RP7wNDRdThSz7Ylivpzi2ImSUBLOxC/7ScPQBeTEMN+eGC4gp3u3gbPR/WZdA93xI3qjuACbEM5yepwvzC+pAf/Amhr9hSdrtH0bRkoW3+VPeLKVbqp70u3dSZbdQn2q+/swdFPdIdxPd/X3D9+WkqlkXwfD0P10f7JGW83fGjgJe0ZHlt7H/n7PnFYDux/i/ODmEd4Pdp19G32yd9xP90axbfHO9bHXD4f64B3DKiukslyrNObpXr2pvt9WQvCOYR3enWuP8K1w174ddbzgHcNKvB8O3o5ytWY7xvzY3yGswrvKKW/uxfmTckmrdjXyL6URhpU4woBrNHZeam7/cbKr3Znwdwi45S8wszDnusszq+/3ZtxRwbuCnBAuYE8Ic+XcqGTtvaadicYoLyV7sa49nytnvB0BbqVar5OBdKU7SaW7FWzD3zHglp89c7xv01AzvVNXbracKEJOBJbPj/dtLLvrdRuN84bwdwxLrbp+38ZObdqHNU9Xvv36jRZ2ltIIQmjUkERdOwm/9KNPrU0T/g6tI8UqM7/u25wTeyHvzO7raLSK5efKabwPfXZN7Av3A52G+5rdzZUz3o4At1JruxvGHs3RiPcL1VGvg4Bbfu7Mw7X/QfxfBsJcNvG3/wLaZy4+80P2swAAAABJRU5ErkJggg=="><span>Free sample notes</span></div></div></div><div class="foot">by Furqan Haider · SQE is a trade mark of the SRA, used under licence. Not affiliated with the SRA or Kaplan.</div></div></body></html>

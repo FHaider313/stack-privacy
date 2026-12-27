@@ -50,3 +50,11 @@ date_scheduled,channel,scheduled_for,type,topic_or_module,image_path,buffer_post
 2026-12-23,stack,2027-01-01T19:18,screenshot,Day 1 of 2027: Hub month view (05-hub-day-summary; QR; no price),stack/2027-01-01-clean-day-one-hub.png,6b2c3b9519ced2050a71574a
 2026-12-23,sqe,2027-01-02T19:00,inside,What's inside: Wills Trusts and Accounts,sqe/2027-01-02-inside-wta.png,6b2c3b96f4651c6202b63948
 2026-12-23,stack,2027-01-02T19:18,how-to,Find your starting weights: 2 reps in reserve (QR; no price),stack/2027-01-02-clean-starting-weights.png,6b2c3b963bd26f9f13fc5bf5
+2026-12-27,sqe,2027-01-03T19:00,tip,Sunday plan: week 1 starts tomorrow (27 weeks to FLK1),sqe/2027-01-03-tip-sunday-plan.png,6b3181cbff2c8162da8ec980
+2026-12-27,stack,2027-01-03T19:18,motivational,Week 1 done. Now beat it (Memory vs STACK; QR; no price),stack/2027-01-03-clean-week-one-beat-it.png,6b3181c97b4f623d929dfacd
+2026-12-27,sqe,2027-01-04T19:00,module,Wills Trusts and Accounts (intestacy carousel 5 slides),sqe/2027-01-04-wta-intestacy-01..05.png,6b3181cb4276e63d63b5f33e
+2026-12-27,stack,2027-01-04T19:18,screenshot,New 2RM flagged (09-log-set-new-2rm; QR; no price),stack/2027-01-04-clean-app-new-2rm.png,6b3181ca4276e63d63b5f299
+2026-12-27,sqe,2027-01-05T19:00,question,Wills Trusts and Accounts (witness-beneficiary s15),sqe/2027-01-05-qotw-wta-witness.png,6b3181cb7b4f623d929dfade
+2026-12-27,stack,2027-01-05T19:18,how-to,How to rest between sets (QR; no price),stack/2027-01-05-clean-how-to-rest.png,6b3181ca65381f754b60c17e
+2026-12-27,sqe,2027-01-06T19:00,tip,Exam technique: spaced recall,sqe/2027-01-06-tip-spaced-recall.png,6b3181cc4276e63d63b5f341
+2026-12-27,stack,2027-01-06T19:18,motivational,Busy gym? Still log it (Spreadsheet vs STACK; QR; no price),stack/2027-01-06-clean-busy-gym.png,6b3181ca7b4f623d929dfad1

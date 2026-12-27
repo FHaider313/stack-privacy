@@ -1,0 +1,31 @@
+{
+ "brand": "sqe",
+ "headline": [
+  "Week 1 starts",
+  "tomorrow."
+ ],
+ "tagline": "27 weeks to FLK1 · 12 July 2027",
+ "block": "points",
+ "block_title": "20-minute Sunday plan",
+ "points": [
+  {
+   "title": "Pick this week's units",
+   "text": "One module, two or three units. Small enough to finish."
+  },
+  {
+   "title": "Book the slots",
+   "text": "Put 25-minute sessions in your diary like appointments."
+  },
+  {
+   "title": "End the week with questions",
+   "text": "A short set on what you covered. Log every mistake."
+  }
+ ],
+ "ticks": [
+  "Save this and repeat it every Sunday"
+ ],
+ "qr": {
+  "url": "https://payhip.com/b/40No2",
+  "caption": "Free sample notes"
+ }
+}

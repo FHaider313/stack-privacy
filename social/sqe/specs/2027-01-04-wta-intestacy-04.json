@@ -1,0 +1,25 @@
+{
+ "brand": "sqe",
+ "headline": [
+  "Rule 3:",
+  "The ladder"
+ ],
+ "tagline": "When there's no spouse",
+ "block": "points",
+ "block_title": "Intestacy",
+ "start": 3,
+ "points": [
+  {
+   "title": "No spouse? Follow the ladder",
+   "text": "Children, then parents, then siblings and on down. Stop at the first class with someone alive."
+  }
+ ],
+ "ticks": [
+  "Exam trap: a home held as joint tenants passes outside the estate",
+  "Ask how an asset was held before you apply s46"
+ ],
+ "qr": {
+  "url": "https://payhip.com/b/40No2",
+  "caption": "Free sample notes"
+ }
+}

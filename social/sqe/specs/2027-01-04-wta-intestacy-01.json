@@ -1,0 +1,29 @@
+{
+ "brand": "sqe",
+ "headline": [
+  "Intestacy:",
+  "3 things to know"
+ ],
+ "tagline": "Wills, Trusts & Accounts",
+ "block": "points",
+ "block_title": "No will? Here's who inherits",
+ "points": [
+  {
+   "title": "Spouse + children: split after the legacy"
+  },
+  {
+   "title": "Separated still counts"
+  },
+  {
+   "title": "No spouse? Follow the ladder"
+  }
+ ],
+ "ticks": [
+  "Save this for FLK2",
+  "3 short rules, in plain English"
+ ],
+ "qr": {
+  "url": "https://payhip.com/b/40No2",
+  "caption": "Free sample notes"
+ }
+}

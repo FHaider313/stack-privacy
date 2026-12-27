@@ -1,0 +1,25 @@
+{
+ "brand": "sqe",
+ "headline": [
+  "Rule 2:",
+  "Who's a spouse?"
+ ],
+ "tagline": "Marriage or civil partnership",
+ "block": "points",
+ "block_title": "Intestacy",
+ "start": 2,
+ "points": [
+  {
+   "title": "Separated still counts",
+   "text": "A separated spouse inherits; a divorced one doesn't. An unmarried partner never does, and a spouse must survive by 28 days."
+  }
+ ],
+ "ticks": [
+  "Exam trap: separation doesn't end spouse status",
+  "Only divorce or dissolution does"
+ ],
+ "qr": {
+  "url": "https://payhip.com/b/40No2",
+  "caption": "Free sample notes"
+ }
+}

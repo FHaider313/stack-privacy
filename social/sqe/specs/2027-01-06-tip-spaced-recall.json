@@ -1,0 +1,31 @@
+{
+ "brand": "sqe",
+ "headline": [
+  "Learn it once.",
+  "Recall it 3 times."
+ ],
+ "tagline": "SQE1 study technique",
+ "block": "points",
+ "block_title": "Spaced recall in 3 steps",
+ "points": [
+  {
+   "title": "Same day: close the notes",
+   "text": "Write down everything you remember about the unit. Then check the gaps."
+  },
+  {
+   "title": "A few days later: answer cold",
+   "text": "Five questions on it, no notes first."
+  },
+  {
+   "title": "A few weeks later: mix it up",
+   "text": "Answer it among questions from other units, like the real paper."
+  }
+ ],
+ "ticks": [
+  "Recalling beats rereading"
+ ],
+ "qr": {
+  "url": "https://payhip.com/b/40No2",
+  "caption": "Free sample notes"
+ }
+}

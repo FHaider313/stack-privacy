@@ -1,0 +1,21 @@
+{
+ "brand": "sqe",
+ "headline": [
+  "Question",
+  "of the week"
+ ],
+ "tagline": "Wills, Trusts & Accounts",
+ "block": "question",
+ "block_title": "Pick your answer, then check the caption",
+ "question": {
+  "scenario": "Hana's will leaves £5,000 to her friend Theo and the rest to her brother. It is signed by Hana and witnessed by her neighbour and by Theo's civil partner. Nobody else witnesses it.",
+  "ask": "What is the effect on the will and on Theo's gift?",
+  "options": [
+   "The whole will is invalid.",
+   "The will is valid and Theo takes his £5,000.",
+   "The will is valid, but the gift to Theo fails.",
+   "The will is valid, and Theo's civil partner takes the £5,000.",
+   "The will is valid, but Theo's gift is halved."
+  ]
+ }
+}

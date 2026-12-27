@@ -1,0 +1,32 @@
+{
+ "brand": "sqe",
+ "headline": [
+  "Want more",
+  "like this?"
+ ],
+ "tagline": "Wills, Trusts & Accounts",
+ "block": "points",
+ "block_title": "What's in the module",
+ "points": [
+  {
+   "title": "17 units in 5 parts",
+   "text": "Wills and intestacy, probate, inheritance tax, trusts, solicitors accounts."
+  },
+  {
+   "title": "A practice question in every unit",
+   "text": "Single best answer style, with the reasoning."
+  },
+  {
+   "title": "A 40-question bank",
+   "text": "Timed at 68 minutes, with 4 on ethics."
+  }
+ ],
+ "ticks": [
+  "Revision notes, not a course",
+  "By an LLB and LLM legal professional"
+ ],
+ "qr": {
+  "url": "https://payhip.com/b/40No2",
+  "caption": "Try free samples first"
+ }
+}

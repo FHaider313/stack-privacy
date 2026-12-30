@@ -1,0 +1,31 @@
+{
+ "brand": "sqe",
+ "headline": [
+  "One page.",
+  "Every number."
+ ],
+ "tagline": "SQE1 revision tip",
+ "block": "points",
+ "block_title": "Build a numbers sheet",
+ "points": [
+  {
+   "title": "Collect as you go",
+   "text": "Every time limit, threshold and deadline in a unit goes on one page."
+  },
+  {
+   "title": "Group it by module",
+   "text": "Contract claim: 6 years. Judicial review: promptly, and within 3 months at most."
+  },
+  {
+   "title": "Test it every week",
+   "text": "Cover the numbers, recall them, and fix the ones you miss."
+  }
+ ],
+ "ticks": [
+  "Save this and start yours tonight"
+ ],
+ "qr": {
+  "url": "https://payhip.com/b/40No2",
+  "caption": "Free sample notes"
+ }
+}
